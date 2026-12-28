@@ -174,6 +174,7 @@
 | [3731-find-missing-elements](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3742-maximum-path-score-in-a-grid) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -411,6 +412,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 ## Topological Sort
 |  |
 | ------- |
@@ -446,6 +448,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3536-maximum-product-of-two-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3731-find-missing-elements) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3886-sum-of-sortable-integers) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Raman12082005/Leetcode-Solution/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -473,6 +476,7 @@
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3806-maximum-bitwise-and-after-increment-operations](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3806-maximum-bitwise-and-after-increment-operations) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Raman12082005/Leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
